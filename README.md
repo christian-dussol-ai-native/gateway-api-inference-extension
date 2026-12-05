@@ -583,6 +583,10 @@ still moving.
 - GAIE: https://gateway-api-inference-extension.sigs.k8s.io/
 - Agentgateway: https://agentgateway.dev/
 
+## Licenses
+
+Code (manifests, scripts, configuration) is licensed under the [Apache License 2.0](./LICENSE). Documentation is licensed under [CC BY-SA 4.0](./LICENSE-content).
+
 ---
 
 *Part of an ongoing series on how Kubernetes is becoming the substrate for AI workloads.
